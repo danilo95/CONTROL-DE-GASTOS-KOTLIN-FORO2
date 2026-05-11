@@ -1,0 +1,66 @@
+com.example.controlgastosfirebas.app-lifecycle-viewmodel-release-0 C:\Users\danil\.gradle\caches\8.9\transforms\00cda7ada13423d19ec2077538fdf2c9\transformed\lifecycle-viewmodel-release\res
+com.example.controlgastosfirebas.app-lifecycle-viewmodel-ktx-2.8.7-1 C:\Users\danil\.gradle\caches\8.9\transforms\0489df171dc655ea83a8e57982a12d77\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.example.controlgastosfirebas.app-ui-util-release-2 C:\Users\danil\.gradle\caches\8.9\transforms\083016c9fb0ac09b18c27138a365ccdd\transformed\ui-util-release\res
+com.example.controlgastosfirebas.app-credentials-play-services-auth-1.6.0-3 C:\Users\danil\.gradle\caches\8.9\transforms\09f819fcffa1beae6078c03b085423e5\transformed\credentials-play-services-auth-1.6.0\res
+com.example.controlgastosfirebas.app-datastore-release-4 C:\Users\danil\.gradle\caches\8.9\transforms\15d0d4463543c81be51f18ffc6a129b1\transformed\datastore-release\res
+com.example.controlgastosfirebas.app-emoji2-1.3.0-5 C:\Users\danil\.gradle\caches\8.9\transforms\2ff061e8b7b3e61a900940387e4c4c29\transformed\emoji2-1.3.0\res
+com.example.controlgastosfirebas.app-runtime-saveable-release-6 C:\Users\danil\.gradle\caches\8.9\transforms\315117858243e3d186d5d152e456c144\transformed\runtime-saveable-release\res
+com.example.controlgastosfirebas.app-datastore-preferences-release-7 C:\Users\danil\.gradle\caches\8.9\transforms\322194485e61aebf3946ade249abaf42\transformed\datastore-preferences-release\res
+com.example.controlgastosfirebas.app-animation-release-8 C:\Users\danil\.gradle\caches\8.9\transforms\33fe2fd06ba667007cdf40eb518fd38f\transformed\animation-release\res
+com.example.controlgastosfirebas.app-datastore-core-release-9 C:\Users\danil\.gradle\caches\8.9\transforms\3453a3c371212aa3ad1973d00ef84534\transformed\datastore-core-release\res
+com.example.controlgastosfirebas.app-lifecycle-viewmodel-savedstate-2.8.7-10 C:\Users\danil\.gradle\caches\8.9\transforms\38d8f4600946b8718ea835c3ef889bd5\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.controlgastosfirebas.app-ui-geometry-release-11 C:\Users\danil\.gradle\caches\8.9\transforms\492fe2dd52e1ab29adc8288f269ab94e\transformed\ui-geometry-release\res
+com.example.controlgastosfirebas.app-core-common-2.0.3-12 C:\Users\danil\.gradle\caches\8.9\transforms\4a08fc228b2f653d565c2ab6e22fd779\transformed\core-common-2.0.3\res
+com.example.controlgastosfirebas.app-play-services-base-18.5.0-13 C:\Users\danil\.gradle\caches\8.9\transforms\500068e4dda93ff467a3396b2279593f\transformed\play-services-base-18.5.0\res
+com.example.controlgastosfirebas.app-core-ktx-1.15.0-14 C:\Users\danil\.gradle\caches\8.9\transforms\530684bb7aaef873675cb4081db05625\transformed\core-ktx-1.15.0\res
+com.example.controlgastosfirebas.app-ui-tooling-data-release-15 C:\Users\danil\.gradle\caches\8.9\transforms\5622a007b037bb7392e2d425239a4970\transformed\ui-tooling-data-release\res
+com.example.controlgastosfirebas.app-foundation-release-16 C:\Users\danil\.gradle\caches\8.9\transforms\56559a685b9dfc8fda197b064cfc42a6\transformed\foundation-release\res
+com.example.controlgastosfirebas.app-core-runtime-2.2.0-17 C:\Users\danil\.gradle\caches\8.9\transforms\56c1d458850a96278c104fde038f9ae4\transformed\core-runtime-2.2.0\res
+com.example.controlgastosfirebas.app-foundation-layout-release-18 C:\Users\danil\.gradle\caches\8.9\transforms\56ea419b3fd87e19bb3d74f99c1d8ffd\transformed\foundation-layout-release\res
+com.example.controlgastosfirebas.app-credentials-1.6.0-19 C:\Users\danil\.gradle\caches\8.9\transforms\592f405569bce6724af27aaec30f3b55\transformed\credentials-1.6.0\res
+com.example.controlgastosfirebas.app-annotation-experimental-1.4.1-20 C:\Users\danil\.gradle\caches\8.9\transforms\59c7f42688b5e66c68cd254171714a86\transformed\annotation-experimental-1.4.1\res
+com.example.controlgastosfirebas.app-ui-unit-release-21 C:\Users\danil\.gradle\caches\8.9\transforms\5a502014912237e6ab1ac87c1112e317\transformed\ui-unit-release\res
+com.example.controlgastosfirebas.app-fragment-1.5.7-22 C:\Users\danil\.gradle\caches\8.9\transforms\5afff747adfe7f6e63cf245068523dfe\transformed\fragment-1.5.7\res
+com.example.controlgastosfirebas.app-ui-tooling-preview-release-23 C:\Users\danil\.gradle\caches\8.9\transforms\62bbfdea8ad42cfd62fef6232e2389d6\transformed\ui-tooling-preview-release\res
+com.example.controlgastosfirebas.app-ui-tooling-release-24 C:\Users\danil\.gradle\caches\8.9\transforms\64910fcfb943a398ea5dc14a93284ed7\transformed\ui-tooling-release\res
+com.example.controlgastosfirebas.app-play-services-auth-21.1.1-25 C:\Users\danil\.gradle\caches\8.9\transforms\6b2f92e3868301cabdffe58d8c1deb44\transformed\play-services-auth-21.1.1\res
+com.example.controlgastosfirebas.app-savedstate-1.2.1-26 C:\Users\danil\.gradle\caches\8.9\transforms\6fdf4a78f9b48a15e964cca19d701a1c\transformed\savedstate-1.2.1\res
+com.example.controlgastosfirebas.app-lifecycle-runtime-ktx-release-27 C:\Users\danil\.gradle\caches\8.9\transforms\7c7c2029baf5b6ac0f92b7b463f4c81f\transformed\lifecycle-runtime-ktx-release\res
+com.example.controlgastosfirebas.app-datastore-preferences-core-release-28 C:\Users\danil\.gradle\caches\8.9\transforms\7e110d27f0e3e60f70674ec5fea65b37\transformed\datastore-preferences-core-release\res
+com.example.controlgastosfirebas.app-lifecycle-livedata-core-2.8.7-29 C:\Users\danil\.gradle\caches\8.9\transforms\7fec85df3a1bebf015c7013cd1a973a5\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.controlgastosfirebas.app-lifecycle-runtime-release-30 C:\Users\danil\.gradle\caches\8.9\transforms\808bb8846a41cf285af771debc66aaee\transformed\lifecycle-runtime-release\res
+com.example.controlgastosfirebas.app-activity-1.9.3-31 C:\Users\danil\.gradle\caches\8.9\transforms\820a6e2e28d2c60b5095209bba81f458\transformed\activity-1.9.3\res
+com.example.controlgastosfirebas.app-appcompat-1.2.0-32 C:\Users\danil\.gradle\caches\8.9\transforms\8500f89ab2a70c3b3ae9f9736ac23ea7\transformed\appcompat-1.2.0\res
+com.example.controlgastosfirebas.app-graphics-path-1.0.1-33 C:\Users\danil\.gradle\caches\8.9\transforms\8abe3b36b3c9025600737690faf44c41\transformed\graphics-path-1.0.1\res
+com.example.controlgastosfirebas.app-material-release-34 C:\Users\danil\.gradle\caches\8.9\transforms\9edd2f9f514b7e4e7a700b632e9d4d5e\transformed\material-release\res
+com.example.controlgastosfirebas.app-lifecycle-runtime-compose-release-35 C:\Users\danil\.gradle\caches\8.9\transforms\a77b7a8539ef233cd3cb9049f25a4d08\transformed\lifecycle-runtime-compose-release\res
+com.example.controlgastosfirebas.app-firebase-common-22.0.1-36 C:\Users\danil\.gradle\caches\8.9\transforms\aacd3f6cccd271406c4fd85d75f0a846\transformed\firebase-common-22.0.1\res
+com.example.controlgastosfirebas.app-activity-ktx-1.9.3-37 C:\Users\danil\.gradle\caches\8.9\transforms\b735894ff3b1ce1a868194fbf0ba76ad\transformed\activity-ktx-1.9.3\res
+com.example.controlgastosfirebas.app-core-1.15.0-38 C:\Users\danil\.gradle\caches\8.9\transforms\b7dcf490d1a3521b4981c8764d6165ca\transformed\core-1.15.0\res
+com.example.controlgastosfirebas.app-biometric-1.1.0-39 C:\Users\danil\.gradle\caches\8.9\transforms\b91dc99985081b7660c97beecb8ec808\transformed\biometric-1.1.0\res
+com.example.controlgastosfirebas.app-lifecycle-process-2.8.7-40 C:\Users\danil\.gradle\caches\8.9\transforms\b97443d57c07f44a8e569f66194918ba\transformed\lifecycle-process-2.8.7\res
+com.example.controlgastosfirebas.app-appcompat-resources-1.2.0-41 C:\Users\danil\.gradle\caches\8.9\transforms\bbee7bb28704f8d8be7df73cc7114f89\transformed\appcompat-resources-1.2.0\res
+com.example.controlgastosfirebas.app-activity-compose-1.9.3-42 C:\Users\danil\.gradle\caches\8.9\transforms\bcc10648419136a8b04c34ae5b874706\transformed\activity-compose-1.9.3\res
+com.example.controlgastosfirebas.app-browser-1.4.0-43 C:\Users\danil\.gradle\caches\8.9\transforms\c0b75d1923996399a2d3c1c0aab16317\transformed\browser-1.4.0\res
+com.example.controlgastosfirebas.app-customview-poolingcontainer-1.0.0-44 C:\Users\danil\.gradle\caches\8.9\transforms\c7d59c7ac2d8c0080870ff5e78e3f248\transformed\customview-poolingcontainer-1.0.0\res
+com.example.controlgastosfirebas.app-play-services-basement-18.8.0-45 C:\Users\danil\.gradle\caches\8.9\transforms\c9efcc9e5a086e2c1301d0882f1589f0\transformed\play-services-basement-18.8.0\res
+com.example.controlgastosfirebas.app-material-icons-core-release-46 C:\Users\danil\.gradle\caches\8.9\transforms\cb594fc82bf345717c0ed775a0245c00\transformed\material-icons-core-release\res
+com.example.controlgastosfirebas.app-savedstate-ktx-1.2.1-47 C:\Users\danil\.gradle\caches\8.9\transforms\cc0bf767c7cfb21e559b3c132c81832b\transformed\savedstate-ktx-1.2.1\res
+com.example.controlgastosfirebas.app-ui-release-48 C:\Users\danil\.gradle\caches\8.9\transforms\cd13e95a7c7f53fd4134b31ad77db0f2\transformed\ui-release\res
+com.example.controlgastosfirebas.app-material3-release-49 C:\Users\danil\.gradle\caches\8.9\transforms\d2bf7a7975faf223f3a8fd27650f8c43\transformed\material3-release\res
+com.example.controlgastosfirebas.app-startup-runtime-1.1.1-50 C:\Users\danil\.gradle\caches\8.9\transforms\d3589e6f28dc04416ff863474b286daa\transformed\startup-runtime-1.1.1\res
+com.example.controlgastosfirebas.app-tracing-1.2.0-51 C:\Users\danil\.gradle\caches\8.9\transforms\d54643b08bda9490321b73c51fe7e557\transformed\tracing-1.2.0\res
+com.example.controlgastosfirebas.app-profileinstaller-1.3.1-52 C:\Users\danil\.gradle\caches\8.9\transforms\db587cf3004a93666b2568de960ae3e0\transformed\profileinstaller-1.3.1\res
+com.example.controlgastosfirebas.app-material-ripple-release-53 C:\Users\danil\.gradle\caches\8.9\transforms\db8b2dfd2ab5bc25cce1461e14fcd3a6\transformed\material-ripple-release\res
+com.example.controlgastosfirebas.app-runtime-release-54 C:\Users\danil\.gradle\caches\8.9\transforms\e376d775fcae4517cbb4912e09f59501\transformed\runtime-release\res
+com.example.controlgastosfirebas.app-animation-core-release-55 C:\Users\danil\.gradle\caches\8.9\transforms\e947c28fe54851edbdcec9d7a09dccd1\transformed\animation-core-release\res
+com.example.controlgastosfirebas.app-ui-graphics-release-56 C:\Users\danil\.gradle\caches\8.9\transforms\ed67061b7097e0a4052af0c2812f695b\transformed\ui-graphics-release\res
+com.example.controlgastosfirebas.app-ui-text-release-57 C:\Users\danil\.gradle\caches\8.9\transforms\fe60ab15e0e8f0fdb75fdc3478c4ff58\transformed\ui-text-release\res
+com.example.controlgastosfirebas.app-pngs-58 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\build\generated\res\pngs\debug
+com.example.controlgastosfirebas.app-res-59 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\build\generated\res\processDebugGoogleServices
+com.example.controlgastosfirebas.app-resValues-60 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\build\generated\res\resValues\debug
+com.example.controlgastosfirebas.app-packageDebugResources-61 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.controlgastosfirebas.app-packageDebugResources-62 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.controlgastosfirebas.app-debug-63 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.controlgastosfirebas.app-debug-64 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\src\debug\res
+com.example.controlgastosfirebas.app-main-65 C:\Users\danil\OneDrive\Documentos\foro 2 dsm\app\src\main\res

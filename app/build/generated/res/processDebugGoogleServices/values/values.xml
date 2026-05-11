@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">818284886570-0hlbgkki252bc8mk2815oiqolsb053tg.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">818284886570</string>
+    <string name="google_api_key" translatable="false">AIzaSyC1kuD6GClrk2zspeP96OeeVd5AIMdwB4Q</string>
+    <string name="google_app_id" translatable="false">1:818284886570:android:664c84e54a62685c95a153</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC1kuD6GClrk2zspeP96OeeVd5AIMdwB4Q</string>
+    <string name="google_storage_bucket" translatable="false">controlgastosfirebase-2e76c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">controlgastosfirebase-2e76c</string>
+</resources>

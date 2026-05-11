@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "818284886570",
+    "project_id": "controlgastosfirebase-2e76c",
+    "storage_bucket": "controlgastosfirebase-2e76c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818284886570:android:664c84e54a62685c95a153",
+        "android_client_info": {
+          "package_name": "com.example.controlgastosfirebas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "818284886570-0hlbgkki252bc8mk2815oiqolsb053tg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1kuD6GClrk2zspeP96OeeVd5AIMdwB4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "818284886570-0hlbgkki252bc8mk2815oiqolsb053tg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
